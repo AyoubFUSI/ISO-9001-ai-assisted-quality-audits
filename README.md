@@ -64,6 +64,7 @@ A successful run saves a new JSON file and reports `AWAITING_REVIEW`. A blocked 
 
 CLI references: [Claude Code](https://code.claude.com/docs/en/cli-reference), [Codex](https://developers.openai.com/codex/cli/reference), [Gemini CLI](https://geminicli.com/docs/cli/headless/).
 
-## TraceExcellence commercial licensing
+## Trace System Development commercial licensing
 
-This repository contains a standalone demonstration, a drafting skill and sample checks against fictional records. TraceExcellence’s proprietary product guardrails and validation checks for reducing unsupported AI-generated claims will be available for purchase under a commercial license once TraceExcellence is complete.
+This repository contains a standalone demonstration, a drafting skill and sample checks against fictional records. Trace System Development’s proprietary product guardrails and validation checks for reducing unsupported AI-generated claims will be available for purchase under a commercial license once TraceExcellence is complete.
+TraceSystemDev.de
