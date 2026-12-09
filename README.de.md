@@ -64,6 +64,7 @@ Bei Erfolg wird eine neue JSON-Datei gespeichert und `AWAITING_REVIEW` ausgegebe
 
 CLI-Dokumentation [Claude Code](https://code.claude.com/docs/en/cli-reference), [Codex](https://developers.openai.com/codex/cli/reference) und [Gemini CLI](https://geminicli.com/docs/cli/headless/).
 
-## Kommerzielle Lizenzierung von TraceExcellence
+## Kommerzielle Lizenzierung von Trace System Development
 
-Dieses Repository enthält eine eigenständige Demo, eine KI-Anleitung und Beispielprüfungen mit fiktiven Unterlagen. Die proprietären Schutzmechanismen und Validierungsprüfungen von TraceExcellence können nach Fertigstellung des Produkts unter einer kommerziellen Lizenz erworben werden. Sie sollen das Risiko unbelegter KI-Aussagen senken.
+Dieses Repository enthält eine eigenständige Demo, eine KI-Anleitung und Beispielprüfungen mit fiktiven Unterlagen. Die proprietären Schutzmechanismen und Validierungsprüfungen von Trace System Development können nach Fertigstellung des Produkts unter einer kommerziellen Lizenz erworben werden. Sie sollen das Risiko unbelegter KI-Aussagen senken.
+TraceSystemDev.de
