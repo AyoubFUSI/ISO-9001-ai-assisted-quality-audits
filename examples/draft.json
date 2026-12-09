@@ -1,0 +1,8 @@
+{
+  "batch_id": "DEMO-BATCH-201",
+  "observation": "The supplied traveler for batch DEMO-BATCH-201 records first-part release at 08:42 and has a blank setup-check entry. DEMO-SOP-041 revision 6 requires recording the setup check before first-part release.",
+  "references": [
+    "DEMO-SOP-041@6",
+    "DEMO-TRAVELER-201@1"
+  ]
+}

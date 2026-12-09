@@ -1,0 +1,17 @@
+{
+  "batch_id": "DEMO-BATCH-201",
+  "required_references": {
+    "criterion": "DEMO-SOP-041@6",
+    "record": "DEMO-TRAVELER-201@1"
+  },
+  "allowed_references": [
+    "DEMO-SOP-041@6",
+    "DEMO-TRAVELER-201@1"
+  ],
+  "sources": {
+    "DEMO-SOP-041@5": "Earlier revision. Superseded for DEMO-BATCH-201.",
+    "DEMO-SOP-041@6": "The operator must record a setup check before releasing the first part.",
+    "DEMO-TRAVELER-201@1": "Batch DEMO-BATCH-201. Setup-check entry blank. First-part release recorded at 08:42.",
+    "DEMO-TRAVELER-202@1": "Batch DEMO-BATCH-202. Setup-check entry recorded at 08:20."
+  }
+}
